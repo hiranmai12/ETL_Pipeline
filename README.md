@@ -190,14 +190,15 @@ WHERE table_name = 'cleaned_data';
 ## Screenshots
 
 ### Main GUI
-![Main GUI](SS/1(1).png)
-![Main GUI](SS/1(2).png)
+![Main GUI](SS/home.png)
+![Main GUI](SS/file-selection.png)
 ### Cleaning Options
-![Cleaning Options](SS/1(3).png)
-![Cleaning Options](SS/1(4).png)
+![Cleaning Options](SS/missing-options.png)
+![Cleaning Options](SS/stats.png)
 ### Quality Report
-![Quality Report](SS/1(5).png)
-![Quality Report](SS/1(6).png)
+![Quality Report](SS/dqa.png)
+### Load to Postgres
+![Quality Report](SS/load.png)
 ![Quality Report](SS/db.png)
 
 ## Future Enhancements
