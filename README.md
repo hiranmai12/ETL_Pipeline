@@ -190,15 +190,15 @@ WHERE table_name = 'cleaned_data';
 ## Screenshots
 
 ### Main GUI
-![Main GUI](screenshots/1(1).png)
-![Main GUI](screenshots/1(2).png)
+![Main GUI](SS/1(1).png)
+![Main GUI](SS/1(2).png)
 ### Cleaning Options
-![Cleaning Options](screenshots/1(3).png)
-![Cleaning Options](screenshots/1(4).png)
+![Cleaning Options](SS/1(3).png)
+![Cleaning Options](SS/1(4).png)
 ### Quality Report
-![Quality Report](screenshots/1(5).png)
-![Quality Report](screenshots/1(6).png)
-![Quality Report](screenshots/Screenshot 2026-12-22 170057.png)
+![Quality Report](SS/1(5).png)
+![Quality Report](SS/1(6).png)
+![Quality Report](SS/db.png)
 
 ## Future Enhancements
 
