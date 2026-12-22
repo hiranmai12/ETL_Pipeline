@@ -199,7 +199,7 @@ WHERE table_name = 'cleaned_data';
 ![Quality Report](SS/dqa.png)
 ### Load to Postgres
 ![Quality Report](SS/load.png)
-![Quality Report](SS/db.png)
+
 
 ## Future Enhancements
 
